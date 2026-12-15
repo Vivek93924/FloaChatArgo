@@ -1,0 +1,12 @@
+@"
+__pycache__/
+*.py[cod]
+venv/
+.venv/
+.env
+chroma_store/
+.pytest_cache/
+.vscode/
+"@ | Out-File -Encoding utf8 .gitignore
+# ARGO dataset files
+argo_csv_files/
